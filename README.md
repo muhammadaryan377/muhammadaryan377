@@ -4,12 +4,13 @@
   <a href="https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/#work"><kbd> W </kbd> &nbsp;Work</a> &nbsp; &nbsp;
   <a href="https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/#about"><kbd> A </kbd> &nbsp;About</a> &nbsp; &nbsp;
   <a href="https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/#lab"><kbd> L </kbd> &nbsp;Lab</a> &nbsp; &nbsp;
-  <a href="https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/#resume"><kbd> R </kbd> &nbsp;Resume</a>
+  <a href="https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/#resume"><kbd> R </kbd> &nbsp;Resume</a> &nbsp; &nbsp;
+  <a href="https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/#explore"><kbd> E </kbd> &nbsp;Explore</a>
 </p>
 
 I’m **Muhammad Aryan**, an AI student at the **University of Central Punjab** in Lahore. I work on document retrieval and AI applications. Right now, I’m studying what makes language models faster and more memory efficient.
 
-[Play the keyboard](https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/muhammad-aryan-0a841a344/) &nbsp; · &nbsp; [Resume PDF](https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/Muhammad-Aryan-Resume.pdf)
+[Play the keyboard](https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/) &nbsp; · &nbsp; [30-second tour](https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/#tour) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/muhammad-aryan-0a841a344/) &nbsp; · &nbsp; [Resume PDF](https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/Muhammad-Aryan-Resume.pdf)
 
 ## <img src="./assets/sections/projects.svg" alt="" width="37" align="absmiddle">Selected work
 
@@ -23,6 +24,8 @@ Preview furniture in a photo of your room. The [storefront](https://github.com/m
 A [Python producer](https://github.com/muhammadaryan377/psx-market-intelligence/blob/main/kafka_layer/producer.py) simulates price and volume changes. Kafka carries the messages to [Spark](https://github.com/muhammadaryan377/psx-market-intelligence/blob/main/spark_layer/stream_processor.py), where each becomes a structured record.
 
 ## <img src="./assets/sections/challenge.svg" alt="" width="37" align="absmiddle">Lab
+
+**[Next word](https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/#ai)** &nbsp; · &nbsp; Each key becomes a possible next word. Choose one and watch the probabilities change.
 
 **[Switch studio](https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/#lab)** &nbsp; · &nbsp; Pick Cream, Walnut or Click. Make an eight-step loop and watch the four keys play it back.
 
@@ -43,6 +46,6 @@ Choose a tool to open an example from my repositories.
 
 ## <img src="./assets/sections/activity.svg" alt="" width="37" align="absmiddle">Public activity
 
-<img src="./assets/activity.svg" width="100%" alt="GitHub contributions, active days, longest streak and public repositories, with a daily contribution calendar">
+<a href="https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/#music"><img src="./assets/activity.svg" width="100%" alt="GitHub activity calendar. Open the keyboard to hear it as a melody."></a>
 
-<sub>Updated daily from GitHub’s public contribution data. &nbsp; [View the workflow](https://github.com/muhammadaryan377/muhammadaryan377/actions/workflows/activity.yml) &nbsp; · &nbsp; [All repositories](https://github.com/muhammadaryan377?tab=repositories)</sub>
+<sub>[Play my year in notes](https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/#music) &nbsp; · &nbsp; Updated daily from GitHub’s public contribution data. &nbsp; [View the workflow](https://github.com/muhammadaryan377/muhammadaryan377/actions/workflows/activity.yml) &nbsp; · &nbsp; [All repositories](https://github.com/muhammadaryan377?tab=repositories)</sub>
