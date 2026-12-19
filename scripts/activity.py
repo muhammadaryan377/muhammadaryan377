@@ -19,23 +19,12 @@ query Profile($login: String!) {
 }
 """
 COLORS = {
-    "NONE": "#192e4b",
-    "FIRST_QUARTILE": "#2d5995",
-    "SECOND_QUARTILE": "#5097dd",
-    "THIRD_QUARTILE": "#49cdc6",
-    "FOURTH_QUARTILE": "#8dffda",
+    "NONE": "#e9e1d8",
+    "FIRST_QUARTILE": "#ffc990",
+    "SECOND_QUARTILE": "#ff9b4f",
+    "THIRD_QUARTILE": "#f56c0b",
+    "FOURTH_QUARTILE": "#aa3c00",
 }
-
-
-DAILY_LINES = (
-    ("BYTE", "Monday’s stand-up has been moved off the keyboard."),
-    ("MISO", "I opened a pull request. The door is still closed."),
-    ("BYTE", "We found the memory leak. Miso forgot the last three meals."),
-    ("MISO", "I prefer local models. They stay on the warm laptop."),
-    ("BYTE", "It’s Friday. The red button is in a drawer."),
-    ("MISO", "I spent the night debugging. The moth got away."),
-    ("BYTE", "The server is resting. The cat is on top of it."),
-)
 
 
 def read_activity(login):
@@ -80,38 +69,30 @@ def draw(user):
                (f"{repos:,}", "Public repos")]
     summary = (f"{total:,} contributions, {active} active days, longest streak of "
                f"{longest} days, {repos:,} public repos")
-    svg = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="418"
- viewBox="0 0 1080 418" role="img" aria-labelledby="title description">
+    svg = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="364"
+ viewBox="0 0 1080 364" role="img" aria-labelledby="title description">
 <title id="title">GitHub activity · {dates}</title>
 <desc id="description">{summary}. Each square is a day, starting on Sunday in each column.</desc>
 <defs>
   <radialGradient id="bg" cx=".15" cy="0" r=".9">
-    <stop stop-color="#113554"/><stop offset=".55" stop-color="#0c2039"/><stop offset="1" stop-color="#071529"/>
+    <stop stop-color="#fffcf8"/><stop offset=".55" stop-color="#f9f5ef"/><stop offset="1" stop-color="#f6f1ea"/>
   </radialGradient>
   <linearGradient id="light">
-    <stop stop-color="#80f9d8"/><stop offset="1" stop-color="#8abbff"/>
+    <stop stop-color="#ac4002"/><stop offset="1" stop-color="#d05504"/>
   </linearGradient>
-  <clipPath id="edge"><rect width="1080" height="418" rx="24"/></clipPath>
 </defs>
 <style>
-  text {{ font-family: Arial, sans-serif; fill:#c2d7ed; font-size:21px }}
-  .value {{ fill:#f5fbff; font-size:48px; font-weight:700; letter-spacing:-1.6px }}
+  text {{ font-family: Arial, sans-serif; fill:#665c52; font-size:21px }}
+  .value {{ fill:#241b15; font-size:48px; font-weight:700; letter-spacing:-1.6px }}
   .primary {{ fill:url(#light) }}
   .trail {{ stroke-dashoffset: 100; animation: slither 34s linear infinite }}
   @keyframes slither {{ to {{ stroke-dashoffset: -7200 }} }}
   @media (prefers-reduced-motion: reduce) {{ .trail {{ display:none }} }}
 </style>
-<rect x=".75" y=".75" width="1078.5" height="416.5" rx="24" stroke="#294669" stroke-width="1.5" fill="url(#bg)"/>
-<g clip-path="url(#edge)">
-  <g transform="rotate(-22 1050 0)" fill="none" stroke="#83ddff" stroke-opacity=".26">
-    <ellipse cx="1080" cy="34" rx="131" ry="23"/>
-    <ellipse cx="1080" cy="34" rx="145" ry="28"/>
-    <circle cx="998" cy="52" r="3" fill="#ffd79a"/>
-  </g>
-</g>''']
+<rect x=".75" y=".75" width="1078.5" height="362.5" rx="24" stroke="#d9cabe" stroke-width="1.5" fill="url(#bg)"/>''']
     for x, (number, label) in zip((40, 310, 558, 835), metrics):
         if x > 40:
-            svg.append(f'<path d="M{x-43} 38v69" stroke="#274662" stroke-width="1.5"/>')
+            svg.append(f'<path d="M{x-43} 38v69" stroke="#d4c6b7" stroke-width="1.5"/>')
         style = "value primary" if x == 40 else "value"
         svg.append(f'<text x="{x}" y="73" class="{style}">{number}</text>')
         svg.append(f'<text x="{x}" y="110">{label}</text>')
@@ -130,7 +111,7 @@ def draw(user):
             path += f"h{span if row % 2 == 0 else -span}"
             if row < 6:
                 path += f"a9.5 9.5 0 0 {1-row%2} 0 19"
-        for length, width, color in [(90, 4, "#4e88d2"), (54, 6, "#6ae8df"), (12, 9, "#ffda95")]:
+        for length, width, color in [(90, 4, "#feac6a"), (54, 6, "#fa6b05"), (12, 9, "#994200")]:
             svg.append(f'<path class="trail" d="{path}" fill="none" stroke="{color}" '
                        f'stroke-width="{width}" stroke-linecap="round" stroke-dasharray="{length} 9000"/>')
     svg.append(f'<text x="40" y="326">{dates}</text>')
@@ -138,11 +119,6 @@ def draw(user):
     for i, fill in enumerate(COLORS.values()):
         svg.append(f'<rect x="{864+i*22}" y="311" width="16" height="16" rx="3" fill="{fill}"/>')
     svg.append('<text x="983" y="326">More</text>')
-    speaker, line = DAILY_LINES[end.weekday()]
-    tint = "#7df9dc" if speaker == "BYTE" else "#ffca8c"
-    svg.append(f'<path d="M40 350h1000" stroke="#294669" stroke-width="1.5"/>')
-    svg.append(f'<text x="40" y="391" style="font-weight:700;letter-spacing:2.5px;fill:{tint}">{speaker}</text>')
-    svg.append(f'<text x="143" y="391">{line}</text>')
     svg.append('</svg>\n')
     return "\n".join(svg)
 
