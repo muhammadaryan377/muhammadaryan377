@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 318" width="1080" height="318" role="img" aria-labelledby="title desc">
+<title id="title">Muhammad Aryan · AI Engineering</title>
+<desc id="desc">AI agents, retrieval and inference. A twisting wireframe ribbon floats inside two elliptical orbits.</desc>
+<defs>
+  <linearGradient id="night" x2="1" y2=".25">
+    <stop stop-color="#071321"/><stop offset=".55" stop-color="#0a1a30"/><stop offset="1" stop-color="#0b0f26"/>
+  </linearGradient>
+  <radialGradient id="blue"><stop stop-color="#0566a3" stop-opacity=".57"/><stop offset="1" stop-color="#0566a3" stop-opacity="0"/></radialGradient>
+  <radialGradient id="violet"><stop stop-color="#613cb9" stop-opacity=".39"/><stop offset="1" stop-color="#5540be" stop-opacity="0"/></radialGradient>
+  <radialGradient id="aura"><stop stop-color="#b1fff8"/><stop offset=".24" stop-color="#65d6ff" stop-opacity=".7"/><stop offset="1" stop-color="#42bcff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ink" x1="0" x2="1" y1="0" y2=".55"><stop stop-color="#9effdf"/><stop offset="1" stop-color="#71caff"/></linearGradient>
+  <pattern id="grid" patternUnits="userSpaceOnUse" width="41" height="41"><path d="M41 0H0V41" fill="none" stroke="#8dc0ff" stroke-opacity=".08"/></pattern>
+  <clipPath id="card"><rect width="1080" height="318" rx="20"/></clipPath>
+  <clipPath id="reveal"><rect class="type" width="530" height="46" y="-34"/></clipPath>
+  <g id="star"><circle r="13" fill="url(#aura)"/><circle r="3" fill="#edffff"/></g>
+</defs>
+<style>
+  @media (prefers-reduced-motion: no-preference) {
+    .type,.caret { animation: type 2.15s steps(37,end) both }
+    .caret line { animation: blink 1.05s step-end 5 }
+    .drift { animation: drift 16s ease-in-out infinite alternate }
+    .orbit { animation: orbit 26s linear infinite }
+    .orbit2 { animation: orbit 37s linear -5s infinite reverse }
+    .stars { animation: pulse 5s ease-in-out infinite alternate }
+  }
+  @keyframes type { from { transform: translateX(-530px) } to { transform: translateX(0) } }
+  @keyframes blink { 50% { opacity:0 } }
+  @keyframes drift { from { transform: rotate(-5deg) scale(.97) } to { transform: rotate(9deg) scale(1.02) } }
+  @keyframes orbit { to { transform: rotate(360deg) } }
+  @keyframes pulse { from { opacity:.48 } to { opacity:1 } }
+</style>
+<g clip-path="url(#card)">
+  <rect width="1080" height="318" fill="url(#night)"/>
+  <ellipse cx="775" cy="200" rx="300" ry="248" fill="url(#blue)"/>
+  <circle cx="961" cy="129" r="245" fill="url(#violet)"/>
+  <rect width="1080" height="318" fill="url(#grid)"/>
+  <g fill="#cfebff" class="stars">
+<circle cx="1001" cy="288" r="1.57" opacity="0.55"/>
+<circle cx="934" cy="295" r="0.62" opacity="0.45"/>
+<circle cx="853" cy="259" r="0.84" opacity="0.24"/>
+<circle cx="562" cy="285" r="1.18" opacity="0.34"/>
+<circle cx="755" cy="289" r="0.56" opacity="0.68"/>
+<circle cx="900" cy="167" r="1.54" opacity="0.43"/>
+<circle cx="1043" cy="283" r="1.13" opacity="0.67"/>
+<circle cx="813" cy="53" r="1.28" opacity="0.66"/>
+<circle cx="781" cy="5" r="1.28" opacity="0.46"/>
+<circle cx="974" cy="167" r="1.71" opacity="0.28"/>
+<circle cx="885" cy="202" r="1.05" opacity="0.68"/>
+<circle cx="768" cy="132" r="1.46" opacity="0.72"/>
+<circle cx="578" cy="65" r="1.3" opacity="0.39"/>
+<circle cx="1053" cy="72" r="0.92" opacity="0.34"/>
+<circle cx="710" cy="254" r="1.46" opacity="0.71"/>
+<circle cx="790" cy="161" r="1.39" opacity="0.28"/>
+<circle cx="941" cy="279" r="0.61" opacity="0.44"/>
+<circle cx="595" cy="83" r="1.73" opacity="0.55"/>
+<circle cx="722" cy="107" r="1.2" opacity="0.51"/>
+<circle cx="965" cy="313" r="1.64" opacity="0.51"/>
+<circle cx="724" cy="159" r="1.56" opacity="0.78"/>
+<circle cx="735" cy="79" r="1.17" opacity="0.58"/>
+<circle cx="844" cy="128" r="0.85" opacity="0.36"/>
+<circle cx="1047" cy="162" r="1.13" opacity="0.5"/>
+<circle cx="805" cy="293" r="0.71" opacity="0.28"/>
+<circle cx="591" cy="255" r="1.21" opacity="0.49"/>
+<circle cx="671" cy="66" r="1.06" opacity="0.32"/>
+<circle cx="708" cy="164" r="0.66" opacity="0.33"/>
+<circle cx="857" cy="141" r="0.75" opacity="0.65"/>
+<circle cx="756" cy="261" r="1.35" opacity="0.74"/>
+<circle cx="786" cy="54" r="1" opacity="0.59"/>
+<circle cx="743" cy="247" r="1.09" opacity="0.33"/>
+<circle cx="898" cy="270" r="1.38" opacity="0.28"/>
+<circle cx="793" cy="306" r="0.56" opacity="0.32"/>
+<circle cx="1040" cy="105" r="1.14" opacity="0.41"/>
+<circle cx="736" cy="74" r="1.46" opacity="0.53"/>
+<circle cx="736" cy="240" r="1.05" opacity="0.59"/>
+<circle cx="953" cy="198" r="1.37" opacity="0.78"/>
+<circle cx="962" cy="171" r="0.75" opacity="0.63"/>
+<circle cx="789" cy="281" r="1.44" opacity="0.31"/>
+<circle cx="963" cy="232" r="1" opacity="0.78"/>
+<circle cx="952" cy="163" r="1.72" opacity="0.36"/>
+<circle cx="900" cy="47" r="0.76" opacity="0.62"/>
+<circle cx="705" cy="172" r="1.33" opacity="0.67"/>
+<circle cx="732" cy="70" r="1.69" opacity="0.38"/>
+<circle cx="897" cy="171" r="1.28" opacity="0.77"/>
+<circle cx="939" cy="231" r="0.69" opacity="0.71"/>
+<circle cx="1035" cy="23" r="1.26" opacity="0.79"/>
+<circle cx="1069" cy="28" r="1.03" opacity="0.5"/>
+<circle cx="1017" cy="36" r="1.39" opacity="0.7"/>
+<circle cx="1005" cy="115" r="1.28" opacity="0.34"/>
+<circle cx="568" cy="291" r="1.34" opacity="0.57"/>
+<circle cx="1051" cy="105" r="1.39" opacity="0.3"/>
+<circle cx="779" cy="170" r="0.59" opacity="0.51"/>
+<circle cx="958" cy="313" r="0.82" opacity="0.31"/>
+<circle cx="566" cy="8" r="0.91" opacity="0.69"/>
+<circle cx="685" cy="34" r="1.33" opacity="0.67"/>
+<circle cx="898" cy="287" r="1.37" opacity="0.44"/>
+<circle cx="839" cy="65" r="0.91" opacity="0.51"/>
+<circle cx="707" cy="181" r="0.98" opacity="0.42"/>
+<circle cx="687" cy="134" r="1.31" opacity="0.71"/>
+<circle cx="875" cy="160" r="1.2" opacity="0.57"/>
+<circle cx="1053" cy="71" r="1.72" opacity="0.52"/>
+<circle cx="1045" cy="26" r="1.6" opacity="0.53"/>
+<circle cx="690" cy="118" r="0.66" opacity="0.38"/>
+<circle cx="716" cy="215" r="0.51" opacity="0.24"/>
+<circle cx="782" cy="32" r="1.23" opacity="0.63"/>
+<circle cx="701" cy="147" r="1.07" opacity="0.79"/>
+<circle cx="925" cy="91" r="0.99" opacity="0.6"/>
+<circle cx="802" cy="271" r="1.01" opacity="0.7"/>
+<circle cx="695" cy="167" r="1.23" opacity="0.33"/>
+<circle cx="987" cy="86" r="1.11" opacity="0.43"/>
+<circle cx="980" cy="212" r="0.86" opacity="0.24"/>
+<circle cx="1034" cy="302" r="1.71" opacity="0.4"/>
+<circle cx="864" cy="293" r="1.25" opacity="0.3"/>
+<circle cx="561" cy="83" r="0.69" opacity="0.65"/>
+  </g>
+  <g transform="translate(858 157)">
+  <circle r="187" fill="none" stroke="#3f77bc" stroke-width="1" stroke-dasharray="1 8"/>
+  <circle r="153" fill="none" stroke="#76c6fc" stroke-opacity=".16"/>
+  <g transform="rotate(-21)">
+    <ellipse rx="205" ry="99" fill="none" stroke="#90bafa" stroke-width=".9" stroke-opacity=".35"/>
+    <ellipse rx="217" ry="109" fill="none" stroke="#496cae" stroke-width="1" stroke-dasharray="3 10" stroke-opacity=".7"/>
+    <g transform="scale(205 99)">
+      <g class="orbit"><g transform="translate(-1 0) scale(.00488 .0101)"><use xlink:href="#star"/></g></g>
+    </g>
+    <g transform="scale(217 109)">
+      <g class="orbit2"><g transform="translate(1 0) scale(.00461 .00917)"><use xlink:href="#star"/></g></g>
+    </g>
+  </g>
+  <g transform="rotate(-18) scale(1.03 .90)">
+    <g class="drift"><g fill="none" stroke-width="1.03" stroke-opacity=".83">
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.918 -0.938 -0.217 -0.299 66.409 -15.856)" stroke="#72f4e6"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.947 -0.917 -0.24 -0.295 71.528 -11.094)" stroke="#70f2e7"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.971 -0.894 -0.264 -0.292 76.657 -6.848)" stroke="#6df0e8"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.991 -0.87 -0.288 -0.29 81.71 -3.148)" stroke="#6beee9"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(1.005 -0.846 -0.312 -0.29 86.587 -0.014)" stroke="#69ecea"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(1.015 -0.821 -0.335 -0.291 91.186 2.548)" stroke="#66eaec"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(1.019 -0.796 -0.358 -0.293 95.402 4.54)" stroke="#64e8ed"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(1.019 -0.771 -0.38 -0.297 99.136 5.98)" stroke="#61e6ee"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(1.014 -0.746 -0.401 -0.302 102.296 6.892)" stroke="#5fe4ef"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(1.005 -0.722 -0.421 -0.308 104.8 7.316)" stroke="#5de2f0"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.991 -0.699 -0.439 -0.315 106.587 7.296)" stroke="#5adff1"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.973 -0.677 -0.456 -0.323 107.61 6.892)" stroke="#58ddf2"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.95 -0.656 -0.472 -0.332 107.847 6.169)" stroke="#56dbf3"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.924 -0.636 -0.485 -0.342 107.295 5.203)" stroke="#53d9f5"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.895 -0.619 -0.497 -0.353 105.976 4.075)" stroke="#51d7f6"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.862 -0.603 -0.506 -0.364 103.931 2.877)" stroke="#4fd5f7"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.826 -0.589 -0.513 -0.376 101.221 1.702)" stroke="#4cd3f8"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.787 -0.577 -0.518 -0.388 97.924 0.65)" stroke="#4ad1f9"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.747 -0.568 -0.521 -0.401 94.13 -0.182)" stroke="#47cffa"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.704 -0.561 -0.521 -0.414 89.94 -0.693)" stroke="#45cdfb"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.66 -0.556 -0.519 -0.427 85.456 -0.788)" stroke="#43cbfc"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.614 -0.554 -0.514 -0.439 80.783 -0.379)" stroke="#40c9fd"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.568 -0.554 -0.507 -0.452 76.019 0.614)" stroke="#3ec7ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.522 -0.557 -0.497 -0.464 71.254 2.257)" stroke="#3fc4ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.475 -0.563 -0.485 -0.476 66.565 4.602)" stroke="#43c2ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.429 -0.571 -0.47 -0.487 62.013 7.682)" stroke="#47bfff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.383 -0.581 -0.452 -0.497 57.641 11.511)" stroke="#4bbcff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.339 -0.594 -0.433 -0.506 53.474 16.077)" stroke="#4fb9ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.296 -0.609 -0.411 -0.515 49.514 21.349)" stroke="#53b7ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.255 -0.626 -0.387 -0.522 45.748 27.266)" stroke="#56b4ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.216 -0.646 -0.36 -0.528 42.145 33.747)" stroke="#5ab1ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.179 -0.666 -0.332 -0.532 38.657 40.684)" stroke="#5eafff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.146 -0.689 -0.302 -0.535 35.227 47.951)" stroke="#62acff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.115 -0.713 -0.271 -0.537 31.792 55.401)" stroke="#66a9ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.087 -0.738 -0.237 -0.536 28.282 62.871)" stroke="#6aa6ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.063 -0.764 -0.203 -0.534 24.631 70.19)" stroke="#6da4ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.043 -0.791 -0.168 -0.531 20.777 77.177)" stroke="#71a1ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.026 -0.818 -0.131 -0.525 16.67 83.653)" stroke="#759eff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.014 -0.846 -0.094 -0.518 12.27 89.445)" stroke="#799cff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.005 -0.874 -0.056 -0.508 7.554 94.388)" stroke="#7d99ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.001 -0.901 -0.018 -0.497 2.517 98.337)" stroke="#8196ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0 -0.928 0.02 -0.484 -2.828 101.166)" stroke="#8493ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.004 -0.953 0.058 -0.468 -8.448 102.778)" stroke="#8891ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.012 -0.978 0.096 -0.451 -14.294 103.106)" stroke="#8c8eff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.024 -1.002 0.133 -0.432 -20.298 102.118)" stroke="#908bff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.04 -1.023 0.169 -0.412 -26.383 99.815)" stroke="#9389ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.06 -1.043 0.205 -0.389 -32.458 96.238)" stroke="#958aff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.083 -1.061 0.239 -0.365 -38.429 91.463)" stroke="#978aff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.11 -1.076 0.273 -0.339 -44.199 85.598)" stroke="#988bff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.141 -1.089 0.304 -0.312 -49.675 78.787)" stroke="#9a8bff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.174 -1.099 0.334 -0.283 -54.77 71.196)" stroke="#9c8cff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.21 -1.106 0.363 -0.253 -59.41 63.017)" stroke="#9e8cff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.248 -1.109 0.389 -0.222 -63.535 54.454)" stroke="#9f8dff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.289 -1.11 0.413 -0.19 -67.101 45.722)" stroke="#a18dff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.332 -1.107 0.435 -0.157 -70.086 37.038)" stroke="#a38eff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.376 -1.1 0.455 -0.123 -72.487 28.611)" stroke="#a48eff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.421 -1.09 0.473 -0.089 -74.322 20.64)" stroke="#a68fff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.467 -1.076 0.488 -0.054 -75.628 13.304)" stroke="#a890ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.513 -1.058 0.5 -0.018 -76.46 6.754)" stroke="#a990ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.56 -1.036 0.51 0.017 -76.888 1.112)" stroke="#ab91ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.606 -1.011 0.518 0.053 -76.993 -3.534)" stroke="#ad91ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.651 -0.982 0.523 0.088 -76.86 -7.134)" stroke="#ae92ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.695 -0.949 0.525 0.123 -76.581 -9.679)" stroke="#b092ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.738 -0.912 0.525 0.158 -76.244 -11.195)" stroke="#b293ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.778 -0.872 0.523 0.192 -75.93 -11.75)" stroke="#b493ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.817 -0.829 0.518 0.225 -75.709 -11.443)" stroke="#b594ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.853 -0.782 0.51 0.257 -75.639 -10.405)" stroke="#b794ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.886 -0.732 0.501 0.289 -75.758 -8.792)" stroke="#b995ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.915 -0.679 0.49 0.319 -76.087 -6.78)" stroke="#b496ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.942 -0.624 0.476 0.348 -76.626 -4.557)" stroke="#af98ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.964 -0.566 0.461 0.375 -77.353 -2.316)" stroke="#a999ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.982 -0.505 0.444 0.401 -78.23 -0.249)" stroke="#a39aff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.997 -0.443 0.425 0.426 -79.199 1.463)" stroke="#9d9cff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(1.006 -0.379 0.406 0.448 -80.186 2.652)" stroke="#979dff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(1.011 -0.313 0.385 0.469 -81.11 3.174)" stroke="#929fff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(1.012 -0.246 0.363 0.488 -81.88 2.91)" stroke="#8ca0ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(1.007 -0.179 0.34 0.506 -82.402 1.772)" stroke="#86a2ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.998 -0.11 0.316 0.521 -82.586 -0.292)" stroke="#80a3ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.984 -0.042 0.293 0.534 -82.346 -3.301)" stroke="#7aa4ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.965 0.027 0.269 0.546 -81.609 -7.237)" stroke="#75a6ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.941 0.095 0.245 0.555 -80.315 -12.05)" stroke="#6fa7ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.912 0.163 0.221 0.563 -78.422 -17.655)" stroke="#69a9ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.878 0.23 0.197 0.568 -75.906 -23.939)" stroke="#63aaff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.84 0.296 0.175 0.572 -72.767 -30.765)" stroke="#5dacff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.797 0.36 0.152 0.574 -69.022 -37.976)" stroke="#58adff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.75 0.422 0.131 0.574 -64.71 -45.402)" stroke="#52aeff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.699 0.483 0.111 0.572 -59.889 -52.863)" stroke="#4cb0ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.645 0.541 0.092 0.569 -54.631 -60.181)" stroke="#46b1ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.587 0.596 0.075 0.564 -49.021 -67.178)" stroke="#40b3ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.525 0.649 0.059 0.558 -43.152 -73.689)" stroke="#3ab4ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.461 0.699 0.045 0.55 -37.122 -79.56)" stroke="#38b6ff"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.394 0.746 0.033 0.541 -31.027 -84.659)" stroke="#3bb9fd"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.325 0.79 0.022 0.531 -24.959 -88.876)" stroke="#3dbcfc"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.255 0.83 0.014 0.52 -19.001 -92.123)" stroke="#40bffb"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.182 0.867 0.007 0.508 -13.224 -94.343)" stroke="#43c1fa"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.109 0.9 0.003 0.496 -7.683 -95.503)" stroke="#45c4f9"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(0.035 0.93 0 0.482 -2.414 -95.597)" stroke="#48c7f8"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(-0.039 0.956 0 0.469 2.562 -94.646)" stroke="#4acaf7"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(-0.113 0.978 0.002 0.455 7.246 -92.695)" stroke="#4dcdf6"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(-0.186 0.996 0.006 0.441 11.655 -89.809)" stroke="#50cff5"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(-0.258 1.011 0.012 0.427 15.824 -86.072)" stroke="#52d2f3"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(-0.329 1.022 0.021 0.413 19.798 -81.584)" stroke="#55d5f2"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(-0.398 1.029 0.031 0.399 23.637 -76.456)" stroke="#58d8f1"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(-0.465 1.033 0.043 0.385 27.404 -70.805)" stroke="#5adbf0"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(-0.529 1.034 0.057 0.372 31.164 -64.756)" stroke="#5ddeef"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(-0.591 1.031 0.072 0.36 34.982 -58.431)" stroke="#60e0ee"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(-0.649 1.026 0.09 0.349 38.913 -51.953)" stroke="#62e3ed"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(-0.704 1.017 0.108 0.338 43.006 -45.438)" stroke="#65e6ec"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(-0.755 1.006 0.128 0.328 47.291 -38.999)" stroke="#67e9ea"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(-0.802 0.992 0.149 0.319 51.786 -32.735)" stroke="#6aece9"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(-0.845 0.976 0.171 0.311 56.489 -26.738)" stroke="#6deee8"/>
+<circle r="50" vector-effect="non-scaling-stroke" transform="matrix(-0.884 0.958 0.194 0.305 61.376 -21.089)" stroke="#6ff1e7"/>
+
+    </g></g>
+  </g>
+</g>
+  <g transform="translate(56 62)" fill="url(#ink)">
+    <path d="M0 26 14 0h8L8 26zm15 0L29 0h8L23 26zm16 0 8-15 8 15z"/>
+    <path d="M68 0v26" stroke="#4d647f" stroke-width="1.5"/>
+    <text x="89" y="20" font-family="Arial, sans-serif" font-size="19" letter-spacing="4.6" font-weight="bold" fill="#92eced">AI ENGINEERING</text>
+  </g>
+  <text x="51" y="178" font-family="Arial, sans-serif" font-size="73" letter-spacing="-3.8" font-weight="700" fill="#f7fbff">Muhammad <tspan fill="url(#ink)">Aryan</tspan></text>
+  <g transform="translate(58 245)">
+    <path d="m1 -17 9 8-9 8" fill="none" stroke="#75f4d4" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(27 0)">
+      <g clip-path="url(#reveal)">
+        <text fill="#cfdfef" font-size="24" font-family="Consolas, 'Liberation Mono', monospace" lengthAdjust="spacingAndGlyphs" textLength="530" xml:space="preserve">AI agents  /  Retrieval  /  Inference</text>
+      </g>
+      <g class="caret"><line x1="535" x2="535" y1="-20" y2="4" stroke="#71eccb" stroke-width="3"/></g>
+    </g>
+  </g>
+</g>
+</svg>
