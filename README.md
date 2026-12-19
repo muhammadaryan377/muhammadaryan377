@@ -25,9 +25,11 @@ A [Python producer](https://github.com/muhammadaryan377/psx-market-intelligence/
 
 ## <img src="./assets/sections/challenge.svg" alt="" width="37" align="absmiddle">Lab
 
+**[Live inference](https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/#inference)** &nbsp; · &nbsp; Run a tiny transformer in your browser. Watch two attention heads and compare the time it takes to generate the same words with and without a KV cache.
+
 **[Next word](https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/#ai)** &nbsp; · &nbsp; Each key becomes a possible next word. Choose one and watch the probabilities change.
 
-**[Switch studio](https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/#lab)** &nbsp; · &nbsp; Pick Cream, Walnut or Click. Make an eight-step loop and watch the four keys play it back.
+**[Switch studio](https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/#lab)** &nbsp; · &nbsp; Pick Cream, Walnut or Click. Make an eight-step loop or [play together](https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/#world) with another visitor.
 
 **[Attention experiment](https://aryan-midnight-sapphire.arianmalik377.chatgpt.site/#playground)** &nbsp; · &nbsp; Double a prompt from 2,048 to 4,096 tokens. The full score matrix grows from 8 to 32 MiB per head at FP16. [Explore the notebook](https://github.com/muhammadaryan377/deep-learning-internals/blob/main/Notebook_08_Transformer_Internals_Attention_QKV_Residuals_and_LayerNorm.ipynb)
 
