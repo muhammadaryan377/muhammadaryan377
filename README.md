@@ -2,12 +2,55 @@
 
 <p align="center">
   <a href="#projects"><strong>Projects</strong></a> &nbsp; · &nbsp;
+  <a href="#tech-stack"><strong>Tech stack</strong></a> &nbsp; · &nbsp;
   <a href="#inference-challenge"><strong>Inference challenge</strong></a> &nbsp; · &nbsp;
   <a href="#public-activity"><strong>Activity</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/muhammadaryan377?tab=repositories"><strong>All repositories ↗</strong></a>
+  <a href="https://github.com/muhammadaryan377?tab=repositories"><strong>All repositories</strong></a>
 </p>
 
-I study AI at the **University of Central Punjab**. I build tools that let people ask questions about their data and check the sources behind each answer. I’m also exploring how to run language models with less memory and lower latency.
+I study AI at the **University of Central Punjab**. I build tools that let people trace an AI answer back to a page in a report or a record in a database. I’m also exploring how to run language models faster with less memory.
+
+## <img src="./assets/sections/projects.svg" alt="" width="37" align="absmiddle">Projects
+
+<p align="center">
+  <a href="https://github.com/muhammadaryan377/ARIA-Final-year"><img src="./assets/projects/aria.svg" width="100%" alt="ARIA · Ask questions about PDFs, CSVs and databases. Open the repository."></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/muhammadaryan377/tryora"><img src="./assets/projects/visully.svg" width="49%" alt="Visully · Preview furniture in your room. Open the repository."></a>
+  <a href="https://github.com/muhammadaryan377/psx-market-intelligence"><img src="./assets/projects/psx.svg" width="49%" alt="PSX Market Intelligence · Simulated streaming market data. Open the repository."></a>
+</p>
+
+<details>
+<summary><strong>ARIA</strong> &nbsp;·&nbsp; How do you check an answer against the original PDF?</summary>
+
+I work on document retrieval and CSV ingestion for our final-year project. We keep the page number when we split a PDF into passages, so readers can go straight from an answer to its source.
+
+[Explore ARIA](https://github.com/muhammadaryan377/ARIA-Final-year) &nbsp;·&nbsp; [PDF processing](https://github.com/muhammadaryan377/ARIA-Final-year/tree/main/document_processor) &nbsp;·&nbsp; [CSV validation](https://github.com/muhammadaryan377/ARIA-Final-year/blob/main/csv_engine/handler.py)
+
+</details>
+
+<details>
+<summary><strong>Visully</strong> &nbsp;·&nbsp; What happens when you try a different fabric?</summary>
+
+You can upload a photo of your room and preview the same piece of furniture in several colours. The Shopify app keeps the room photo between previews and clears it when you switch rooms.
+
+[Explore Visully](https://github.com/muhammadaryan377/tryora) &nbsp;·&nbsp; [Storefront](https://github.com/muhammadaryan377/tryora/blob/main/packages/storefront/src/main.ts) &nbsp;·&nbsp; [Preview flow](https://github.com/muhammadaryan377/tryora/blob/main/packages/core/src/flow.ts)
+
+</details>
+
+<details>
+<summary><strong>PSX</strong> &nbsp;·&nbsp; How does a simulated price update move through Kafka and Spark?</summary>
+
+Every two seconds, a Python producer samples Pakistan Stock Exchange data and simulates a change in price and volume. Spark reads each Kafka message and turns it into a structured record.
+
+[Explore PSX](https://github.com/muhammadaryan377/psx-market-intelligence) &nbsp;·&nbsp; [Kafka producer](https://github.com/muhammadaryan377/psx-market-intelligence/blob/main/kafka_layer/producer.py) &nbsp;·&nbsp; [Spark processor](https://github.com/muhammadaryan377/psx-market-intelligence/blob/main/spark_layer/stream_processor.py)
+
+</details>
+
+## <img src="./assets/sections/stack.svg" alt="" width="37" align="absmiddle">Tech stack
+
+Select a tool to see how I use it in a project.
 
 <p align="center">
   <a href="https://github.com/muhammadaryan377/ARIA-Final-year/blob/main/document_processor/chunking.py"><img src="./assets/tools/python.svg" width="94" alt="Python · PDF chunking" title="Python · PDF chunking"></a>
@@ -18,36 +61,7 @@ I study AI at the **University of Central Punjab**. I build tools that let peopl
   <a href="https://github.com/muhammadaryan377/tryora/blob/main/packages/core/src/flow.ts"><img src="./assets/tools/typescript.svg" width="94" alt="TypeScript · Shopify preview flow" title="TypeScript · Shopify preview flow"></a>
 </p>
 
-## Projects
-
-<details open>
-<summary><strong>ARIA</strong> &nbsp;·&nbsp; Ask questions across PDFs, CSVs and databases</summary>
-
-For our final-year project, I work on document retrieval and CSV ingestion. When ARIA splits a report into passages, it keeps track of the page each passage came from. That lets you check an answer against the original document.
-
-[Explore ARIA](https://github.com/muhammadaryan377/ARIA-Final-year) &nbsp;·&nbsp; [PDF processing](https://github.com/muhammadaryan377/ARIA-Final-year/tree/main/document_processor) &nbsp;·&nbsp; [CSV validation](https://github.com/muhammadaryan377/ARIA-Final-year/blob/main/csv_engine/handler.py)
-
-</details>
-
-<details>
-<summary><strong>Visully</strong> &nbsp;·&nbsp; Preview furniture in a photo of your room</summary>
-
-A Shopify shopper can upload a room photo and try a different fabric or colour on the same piece of furniture. The app keeps the photo between previews and clears it when the shopper switches rooms.
-
-[Explore Visully](https://github.com/muhammadaryan377/tryora) &nbsp;·&nbsp; [Storefront](https://github.com/muhammadaryan377/tryora/blob/main/packages/storefront/src/main.ts) &nbsp;·&nbsp; [Preview flow](https://github.com/muhammadaryan377/tryora/blob/main/packages/core/src/flow.ts)
-
-</details>
-
-<details>
-<summary><strong>PSX Market Intelligence</strong> &nbsp;·&nbsp; Stream simulated stock prices with Kafka and Spark</summary>
-
-Every two seconds, a Python producer samples a row of Pakistan Stock Exchange data and simulates a change in price and volume. Spark reads the Kafka messages and turns each update into a structured record.
-
-[Explore PSX](https://github.com/muhammadaryan377/psx-market-intelligence) &nbsp;·&nbsp; [Kafka producer](https://github.com/muhammadaryan377/psx-market-intelligence/blob/main/kafka_layer/producer.py) &nbsp;·&nbsp; [Spark processor](https://github.com/muhammadaryan377/psx-market-intelligence/blob/main/spark_layer/stream_processor.py)
-
-</details>
-
-## Inference challenge
+## <img src="./assets/sections/challenge.svg" alt="" width="37" align="absmiddle">Inference challenge
 
 A prompt grows from **2,048 to 4,096 tokens**. For one self-attention head, what happens to the number of entries in the full score matrix?
 
@@ -61,13 +75,17 @@ The number of queries doubles. Each query also has twice as many keys to compare
 <details>
 <summary><strong>4×</strong> as many entries</summary>
 
-**Exactly.** Each token gets a row and a column. The matrix grows from 2,048² (about 4.2 million entries) to 4,096² (about 16.8 million). That’s the size of the full matrix. Actual runtime depends on the implementation and hardware.
+**Exactly.** The matrix has one row and one column per token. Double both dimensions and four copies of the original square fit inside the new one.
+
+<img src="./assets/attention.svg" width="100%" alt="2,048 squared gives 4,194,304 scores. 4,096 squared gives 16,777,216 scores. Each tile represents 512 queries by 512 keys.">
+
+This counts scores in the full matrix. Actual runtime depends on the implementation and hardware.
 
 </details>
 
 [See the calculation in my PyTorch notebook](https://github.com/muhammadaryan377/deep-learning-internals/blob/main/Notebook_08_Transformer_Internals_Attention_QKV_Residuals_and_LayerNorm.ipynb) &nbsp;·&nbsp; [Browse the notebooks](https://github.com/muhammadaryan377/deep-learning-internals)
 
-## Public activity
+## <img src="./assets/sections/activity.svg" alt="" width="37" align="absmiddle">Public activity
 
 <img src="./assets/activity.svg" width="100%" alt="GitHub contributions, active days, longest streak and public repositories, with a daily contribution calendar">
 
