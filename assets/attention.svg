@@ -3,13 +3,13 @@
 <desc id="desc">A 2,048 by 2,048 matrix has 4,194,304 entries. A 4,096 by 4,096 matrix has 16,777,216. Each small tile stands for 512 query tokens by 512 key tokens.</desc>
 <defs>
   <linearGradient id="bg" x2="1" y2="1">
-    <stop stop-color="#0e0d1c"/><stop offset=".85" stop-color="#241934"/><stop offset="1" stop-color="#161125"/>
+    <stop stop-color="#071529"/><stop offset=".85" stop-color="#102c49"/><stop offset="1" stop-color="#0c1b31"/>
   </linearGradient>
   <linearGradient id="old" x1="0" y1="0" x2=".4" y2="1">
-    <stop stop-color="#ffdeab"/><stop offset="1" stop-color="#ffa578"/>
+    <stop stop-color="#90ffe0"/><stop offset="1" stop-color="#3fc0b1"/>
   </linearGradient>
   <linearGradient id="new" x1="0" y1="0" x2=".4" y2="1">
-    <stop stop-color="#dfc2ff"/><stop offset="1" stop-color="#9975e8"/>
+    <stop stop-color="#a1d6ff"/><stop offset="1" stop-color="#5085dc"/>
   </linearGradient>
   <g id="row">
     <rect width="21" height="21" rx="4"/><rect x="25" width="21" height="21" rx="4"/>
@@ -21,19 +21,19 @@
   </g>
 </defs>
 <style>
-  text { font-family:Arial,sans-serif; font-size:26px; fill:#e5d9ee }
-  .value { font-size:38px; font-weight:bold; fill:#fffaf2; letter-spacing:-1.1px }
+  text { font-family:Arial,sans-serif; font-size:26px; fill:#c2d4ee }
+  .value { font-size:38px; font-weight:bold; fill:#f5fbff; letter-spacing:-1.1px }
   @media (prefers-reduced-motion:no-preference) {
     .columns { animation:show 1.1s both }
     .rows { animation:show 1.1s .65s both }
   }
   @keyframes show { from { opacity:.18 } to { opacity:1 } }
 </style>
-<rect x="1" y="1" width="1078" height="302" rx="24" fill="url(#bg)" stroke="#463456" stroke-width="2"/>
+<rect x="1" y="1" width="1078" height="302" rx="24" fill="url(#bg)" stroke="#2b4764" stroke-width="2"/>
 <use xlink:href="#square" fill="url(#old)" x="57" y="89"/>
 <text x="182" y="128" class="value">2,048 tokens</text>
 <text x="184" y="171">4,194,304 scores</text>
-<path d="M444 136h76m-18-18 18 18-18 18" fill="none" stroke="#ffcfa1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M444 136h76m-18-18 18 18-18 18" fill="none" stroke="#8fddb3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <g transform="translate(564,37)">
   <use xlink:href="#square" fill="url(#old)"/>
   <use xlink:href="#square" class="columns" fill="url(#new)" x="103"/>
@@ -43,5 +43,5 @@
 </g>
 <text x="797" y="128" class="value">4,096 tokens</text>
 <text x="799" y="171">16,777,216 scores</text>
-<text x="540" y="276" text-anchor="middle" style="font-size:20px;fill:#c8bcd7">Each tile represents 512 queries × 512 keys.</text>
+<text x="540" y="276" text-anchor="middle" style="font-size:20px;fill:#b3c7e7">Each tile represents 512 queries × 512 keys.</text>
 </svg>
